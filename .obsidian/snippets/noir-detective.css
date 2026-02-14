@@ -1,0 +1,309 @@
+/* @settings
+name: Noir Detective Theme
+id: noir-detective
+settings:
+  - id: accent-color
+    title: Accent Color
+    type: variable-color
+    default: '#8a0303'
+    format: hex
+  - id: banner-offset
+    title: Banner Text Offset
+    type: variable-number
+    default: 270
+    format: px
+  - id: typewriter-headers
+    title: Typewriter Headers
+    type: class-toggle
+    default: true
+    className: noir-headers
+  - id: typewriter-body
+    title: Typewriter Body Text
+    type: class-toggle
+    default: false
+    className: noir-body
+  - id: bg-color
+    title: Paper Background
+    type: variable-color
+    default: '#1e1e1e'
+    format: hex
+  - id: sidebar-color
+    title: Desk Background (Sidebar)
+    type: variable-color
+    default: '#141414'
+    format: hex
+*/
+
+:root {
+    /* --- Palette Defaults --- */
+    --noir-accent: #8a0303;
+    --noir-bg: #1e1e1e;
+    --noir-sidebar: #141414;
+    --noir-text: #d4d4d4;
+    --noir-text-muted: #7a7a7a;
+    --noir-border: #333333;
+
+    /* --- Fonts --- */
+    --font-typewriter: 'Courier New', Courier, monospace;
+
+    /* --- Banner --- */
+    --banner-offset: 270px;
+}
+
+body {
+    /* Obsidian Overrides */
+    --interactive-accent: var(--noir-accent);
+    --interactive-accent-hover: #a10404;
+    --text-selection: rgba(138, 3, 3, 0.3);
+
+    --background-primary: var(--bg-color, var(--noir-bg));
+    --background-secondary: var(--sidebar-color, var(--noir-sidebar));
+
+    --text-normal: var(--noir-text);
+    --text-muted: var(--noir-text-muted);
+
+    --splitter-weight: 2px;
+}
+
+/* --- Banner Fix --- */
+.obsidian-banner-wrapper {
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    height: 250px !important;
+    z-index: 0 !important;
+    margin: 0 !important;
+    mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+    /* Fade out bottom */
+    -webkit-mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+}
+
+.inline-title {
+    margin-top: var(--banner-offset) !important;
+    position: relative;
+    z-index: 1;
+    text-shadow: 2px 2px 0px var(--background-primary);
+    /* Pop off background */
+}
+
+.markdown-preview-view {
+    padding-top: var(--banner-offset) !important;
+}
+
+/* --- Typography --- */
+body.noir-headers h1,
+body.noir-headers h2,
+body.noir-headers h3,
+body.noir-headers h4,
+body.noir-headers h5,
+body.noir-headers h6 {
+    font-family: var(--font-typewriter) !important;
+    letter-spacing: -0.5px;
+    color: var(--text-normal);
+}
+
+body.noir-body .markdown-source-view,
+body.noir-body .markdown-preview-view {
+    font-family: var(--font-typewriter) !important;
+}
+
+/* --- UI Polish --- */
+
+/* Checkboxes - The "X" Mark */
+input[type="checkbox"] {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 16px;
+    height: 16px;
+    border: 1px solid var(--text-muted);
+    border-radius: 2px;
+    background-color: transparent;
+    position: relative;
+    cursor: pointer;
+}
+
+input[type="checkbox"]:checked {
+    border-color: var(--interactive-accent);
+}
+
+input[type="checkbox"]:checked::before {
+    content: "✕";
+    position: absolute;
+    top: -2px;
+    left: 1px;
+    color: var(--interactive-accent);
+    font-size: 14px;
+    font-weight: bold;
+    font-family: sans-serif;
+}
+
+/* Callouts - Case Files */
+.callout {
+    background-color: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--noir-border);
+    border-left: 4px solid var(--interactive-accent);
+    border-radius: 2px;
+    box-shadow: 4px 4px 0px rgba(0, 0, 0, 0.2);
+}
+
+/* Blockquotes - Witness Statements */
+blockquote {
+    border-left: 2px solid var(--interactive-accent);
+    font-style: italic;
+    background: rgba(0, 0, 0, 0.1);
+    padding: 10px 20px;
+    margin-left: 0;
+    margin-right: 0;
+}
+
+/* Tables - Evidence Logs */
+.table-view-table th {
+    font-family: var(--font-typewriter);
+    border-bottom: 2px solid var(--interactive-accent);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.9em;
+}
+
+/* Scrollbars - Thin & Discrete */
+::-webkit-scrollbar {
+    width: 8px;
+    background-color: var(--background-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: var(--noir-border);
+    border-radius: 4px;
+}
+
+/* Kanban Board Polish */
+.kanban-plugin__lane-header-text {
+    font-family: var(--font-typewriter) !important;
+    font-weight: bold;
+    color: var(--interactive-accent);
+}
+
+/* --- Fun Extras --- */
+
+/* 1. Redacted Text (Highlights) */
+/* Hover to reveal secrets! */
+.markdown-preview-view mark,
+.cm-s-obsidian span.cm-formatting-highlight,
+.cm-s-obsidian span.cm-highlight {
+    background-color: black !important;
+    color: black !important;
+    padding: 2px 4px;
+    border-radius: 2px;
+    transition: color 0.3s ease;
+    cursor: help;
+}
+
+.markdown-preview-view mark:hover,
+.cm-s-obsidian span.cm-highlight:hover {
+    color: var(--interactive-accent) !important;
+    /* Reveals in red ink */
+    background-color: rgba(0, 0, 0, 0.1) !important;
+}
+
+/* 2. Polaroid Evidence (Images) */
+/* Standalone images look like photos on a board */
+.markdown-preview-view img,
+.markdown-source-view img {
+    border: 8px solid #f0f0f0;
+    border-bottom: 25px solid #f0f0f0;
+    /* The Polaroid chin */
+    box-shadow: 2px 4px 8px rgba(0, 0, 0, 0.4);
+    border-radius: 2px;
+    background-color: #f0f0f0;
+    transform: rotate(-1deg);
+    transition: transform 0.3s ease;
+}
+
+.markdown-preview-view img:hover,
+.markdown-source-view img:hover {
+    transform: rotate(0deg) scale(1.02);
+    z-index: 10;
+}
+
+/* 3. Custom Callouts */
+/* Clue: Evidence Bag */
+.callout[data-callout="clue"] {
+    --callout-color: 218, 165, 32;
+    /* Gold */
+    --callout-icon: lucide-fingerprint;
+    background-color: rgba(218, 165, 32, 0.1);
+    border-left-color: rgba(218, 165, 32, 0.8);
+}
+
+/* Suspect: Silhouette */
+.callout[data-callout="suspect"] {
+    --callout-color: 138, 3, 3;
+    /* Blood Red */
+    --callout-icon: lucide-user;
+    background-color: rgba(138, 3, 3, 0.1);
+}
+
+/* Hypothesis: Lightbulb Moment */
+.callout[data-callout="hypothesis"] {
+    --callout-color: 255, 191, 0;
+    /* Amber */
+    --callout-icon: lucide-lightbulb;
+    background-color: rgba(255, 191, 0, 0.08);
+    border-left-color: rgba(255, 191, 0, 0.8);
+}
+
+/* Timeline: Clock */
+.callout[data-callout="timeline"] {
+    --callout-color: 64, 224, 208;
+    /* Teal */
+    --callout-icon: lucide-clock;
+    background-color: rgba(64, 224, 208, 0.08);
+    border-left-color: rgba(64, 224, 208, 0.8);
+}
+
+/* Case File: Folder */
+.callout[data-callout="casefile"] {
+    --callout-color: 138, 3, 3;
+    /* Blood Red */
+    --callout-icon: lucide-folder-open;
+    background-color: rgba(138, 3, 3, 0.08);
+    border-left-color: rgba(138, 3, 3, 0.8);
+}
+
+/* Solved: Case Closed */
+.callout[data-callout="solved"] {
+    --callout-color: 50, 205, 50;
+    /* Green */
+    --callout-icon: lucide-check-circle;
+    background-color: rgba(50, 205, 50, 0.1);
+    border-left-color: rgba(50, 205, 50, 0.8);
+}
+
+/* Interrogation: Speech Bubble */
+.callout[data-callout="interrogation"] {
+    --callout-color: 147, 112, 219;
+    /* Purple */
+    --callout-icon: lucide-message-circle;
+    background-color: rgba(147, 112, 219, 0.1);
+    border-left-color: rgba(147, 112, 219, 0.8);
+    font-style: italic;
+}
+
+/* Session: Reading Log */
+.callout[data-callout="session"] {
+    --callout-color: 100, 149, 237;
+    /* Cornflower Blue */
+    --callout-icon: lucide-book-open;
+    background-color: rgba(100, 149, 237, 0.08);
+    border-left-color: rgba(100, 149, 237, 0.8);
+}
+
+/* Alibi: Shield */
+.callout[data-callout="alibi"] {
+    --callout-color: 46, 139, 87;
+    /* Sea Green */
+    --callout-icon: lucide-shield;
+    background-color: rgba(46, 139, 87, 0.08);
+    border-left-color: rgba(46, 139, 87, 0.8);
+}

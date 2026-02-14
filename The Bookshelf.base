@@ -1,0 +1,14 @@
+views:
+  - type: cards
+    name: View
+    filters:
+      and:
+        - file.path.startsWith("Library/")
+        - '!file.folder.endsWith("Characters and Suspects")'
+        - '!file.folder.endsWith("Clues and Evidence")'
+        - '!file.folder.endsWith("Hypotheses")'
+        - '!file.folder.endsWith("Reading Sessions")'
+        - '!file.folder.endsWith("Timelines")'
+    image: note.localCoverImage
+    imageFit: contain
+    imageAspectRatio: 1.5

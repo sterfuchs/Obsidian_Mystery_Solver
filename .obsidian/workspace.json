@@ -1,0 +1,233 @@
+{
+  "main": {
+    "id": "58a6778d977dec6f",
+    "type": "split",
+    "children": [
+      {
+        "id": "59acd8c9fdf83641",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "000f3a114541ba7a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Plugin Guide.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Plugin Guide"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "9ecda6450115167b",
+    "type": "split",
+    "children": [
+      {
+        "id": "a16c24abe48d1658",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7d985e9626d8f023",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "556f27aa3edc85fe",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "79ee58d9faba84dd",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "5e989c0e59f156d9",
+    "type": "split",
+    "children": [
+      {
+        "id": "c4a0229af9a57fff",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "44a6f09e9a315375",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "_TEMPLATES/Reading Session – Template.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Reading Session – Template"
+            }
+          },
+          {
+            "id": "cc7695176d2a5c20",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "_TEMPLATES/Reading Session – Template.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Reading Session – Template"
+            }
+          },
+          {
+            "id": "8936e514d6c62476",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "d4d2f370c85c7713",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "31736f4c2e8584b9",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "_TEMPLATES/Reading Session – Template.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Reading Session – Template"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-kanban:Create new board": false,
+      "templater-obsidian:Templater": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "obsidian-book-search-plugin:Create new book note": false
+    }
+  },
+  "active": "000f3a114541ba7a",
+  "lastOpenFiles": [
+    "Untitled.md",
+    "Home.md",
+    "Obsidian_Mystery_Solver/README.md",
+    "Obsidian_Mystery_Solver",
+    "Excalidraw/Drawing 2026-01-26 00.44.34.excalidraw.md",
+    "Excalidraw/Drawing 2026-01-25 23.21.53.excalidraw.md",
+    "Library/And Then there Were None/And Then there Were None.md",
+    "The Bookshelf.base",
+    "Library/Demo Mystery/Detective Dashboard.md",
+    "Library/And Then There Was None/And Then There Was None.md",
+    "Library/And Then there Were None/Timelines",
+    "Library/And Then there Were None/Reading Sessions",
+    "Library/And Then there Were None/Hypotheses",
+    "Library/And Then there Were None/Clues and Evidence",
+    "Library/And Then there Were None/Characters and Suspects",
+    "Library/And Then there Were None",
+    "_COVERS/And Then There Were None - Agatha Christie.jpg",
+    "_COVERS/And Then There Were None (Agatha Christie Mysteries Collection) - Agatha Christie.jpg",
+    "Library/And Then There Was None/Timelines",
+    "Library/And Then There Was None/Reading Sessions",
+    "Library/Oops/Oops.md",
+    "Library/Demo Mystery/00 - CASE DASHBOARD 1.md",
+    "Library/Demo Mystery/00 - CASE DASHBOARD.md",
+    "Detective's Handbook.md",
+    "Global Character Index.md",
+    "_TEMPLATES/Book Dashboard - Template.md",
+    "_TEMPLATES/Case Closed - Template.md",
+    "Plugin Guide.md",
+    "Reading List.md",
+    "_TEMPLATES/Clue - Template.md",
+    "_TEMPLATES/Reading Session – Template.md",
+    "_TEMPLATES/Suspect - Template.md",
+    "_TEMPLATES/Hypothesis – Template.md",
+    "_TEMPLATES/Event - Template.md",
+    "Library/Boo/Clues and Evidence/New Clue.md",
+    "Library/Boo/Boo.md",
+    "Library/Boo/Characters and Suspects/New Suspect.md",
+    "Boo/Characters and Suspects/New Suspect.md",
+    "Library/Demo Mystery/Master Investigation Canvas.canvas",
+    "Master Investigation Canvas.canvas"
+  ]
+}

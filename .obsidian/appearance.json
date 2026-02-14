@@ -1,0 +1,9 @@
+{
+  "accentColor": "#8a0303",
+  "enabledCssSnippets": [
+    "noir-detective"
+  ],
+  "theme": "obsidian",
+  "baseFontSize": 16,
+  "cssTheme": "Typewriter"
+}
